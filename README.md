@@ -20,3 +20,7 @@ This project focuses on performing end-to-end data analysis on a real-world data
 
 ## Author
 Sugumar S
+## Dashboard Preview
+
+![Dashboard](dashboard.png)
+Updated README with dashboard preview
